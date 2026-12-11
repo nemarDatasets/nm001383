@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Shutian Yang": {},
+    "DongXuan Li": {},
+    "Chen Chen": {},
+    "Xiangyang Zhu": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15070187",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-05733-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001383",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001383",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.15077957",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Dataset: CEMHSEY (ConsecutivE Multi-day High-density Surface ElectromyographY), Part II",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "187 GB (1715 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset provides raw continuous 320-channel high-density surface electromyography (HD-sEMG) recordings from the right forearm, acquired over 11 consecutive days. Part II contains six gesture-task participants and three grasp-task participants (S11-S13) from the CEMHSEY study, converted to BIDS-EMG format. It supports research on the multi-day stability of myoelectric signals and on gesture and grasp recognition.",
+  "methods_description": "Right-forearm HD-sEMG was recorded at 2048 Hz with an OT Bioelettronica Quattrocento amplifier (gain 150, 10-4400 Hz hardware bandpass, no software filtering). Five electrode grids were used: three 8x8 grids with 10 mm spacing on the proximal forearm and two 5x13 grids with 8 mm spacing on the distal forearm. Each participant was recorded on 11 consecutive days. Gesture trials lasted 180 s and grasp trials 30 s. Data were converted to 24-bit BDF files.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "high-density surface EMG"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "grasp"
+    },
+    {
+      "term": "multi-day recordings"
+    },
+    {
+      "term": "forearm"
+    }
+  ],
+  "source_hash": "fbfac8fc56f192e17916bd382254fadc34495c3c75867a65ba1d93735e8b7937"
+}
