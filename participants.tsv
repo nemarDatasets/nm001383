@@ -1,0 +1,10 @@
+participant_id	species	subdataset
+sub-gesture01	homo sapiens	GESTURE
+sub-gesture02	homo sapiens	GESTURE
+sub-gesture03	homo sapiens	GESTURE
+sub-gesture04	homo sapiens	GESTURE
+sub-gesture05	homo sapiens	GESTURE
+sub-gesture06	homo sapiens	GESTURE
+sub-grasp11	homo sapiens	GRASP
+sub-grasp12	homo sapiens	GRASP
+sub-grasp13	homo sapiens	GRASP

@@ -1,0 +1,12 @@
+onset	duration	trial_type
+5.0000	10.0000	hand_close
+20.0000	10.0000	hand_open
+35.0000	10.0000	wrist_flexion
+50.0000	10.0000	wrist_extension
+65.0000	10.0000	radial_deviation
+80.0000	10.0000	ulnar_deviation
+95.0000	10.0000	forearm_pronation
+110.0000	10.0000	forearm_supination
+125.0000	10.0000	two_finger_pinch
+140.0000	10.0000	three_finger_pinch
+155.0000	10.0000	lateral_pinch

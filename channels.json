@@ -1,0 +1,8 @@
+{
+  "reference": {
+    "Description": "Monopolar reference scheme"
+  },
+  "target_muscle": {
+    "Description": "Proximal or distal right forearm compartment covered by the 5-grid 320-channel array"
+  }
+}

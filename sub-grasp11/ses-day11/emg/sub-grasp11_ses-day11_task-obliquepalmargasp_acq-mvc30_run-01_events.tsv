@@ -1,0 +1,4 @@
+onset	duration	trial_type
+5.0000	5.0000	isometric_ramp_up
+10.0000	10.0000	isometric_hold
+20.0000	5.0000	isometric_ramp_down

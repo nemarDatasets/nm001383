@@ -1,0 +1,12 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "subdataset": {
+    "Description": "CEMHSEY sub-dataset cohort (5 of 6 GESTURE participants also participated in the 13-subject GRASP cohort; upstream does not publish a cross-subdataset subject key)",
+    "Levels": {
+      "GESTURE": "CEMHSEY GESTURE 11-day 11-gesture sub-dataset (S1-S6)",
+      "GRASP": "CEMHSEY GRASP 11-day 7-grasp isometric force sub-dataset (Part II S11-S13)"
+    }
+  }
+}

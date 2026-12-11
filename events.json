@@ -1,0 +1,32 @@
+{
+  "onset": {
+    "Description": "Prompted task phase or gesture onset relative to trial start",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Prompted task phase or gesture duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Hand gesture or isometric ramp/hold phase",
+    "Levels": {
+      "hand_close": "Hand close (HC)",
+      "hand_open": "Hand open (HO)",
+      "wrist_flexion": "Wrist flexion (WF)",
+      "wrist_extension": "Wrist extension (WE)",
+      "radial_deviation": "Radial deviation (RD)",
+      "ulnar_deviation": "Ulnar deviation (UD)",
+      "forearm_pronation": "Forearm pronation (FP)",
+      "forearm_supination": "Forearm supination (FS)",
+      "two_finger_pinch": "Two-finger pad-to-pad pinch (2-F PpP)",
+      "three_finger_pinch": "Three-finger pad-to-pad pinch (3-F PpP)",
+      "lateral_pinch": "Lateral pinch (LatP)",
+      "isometric_ramp_up": "5 s linear isometric force ramp-up from rest to target %MVC",
+      "isometric_hold": "10 s steady isometric force hold at target %MVC (10%, 30%, or 50% MVC)",
+      "isometric_ramp_down": "5 s linear isometric force ramp-down from target %MVC back to rest"
+    },
+    "LongName": "Event category"
+  }
+}

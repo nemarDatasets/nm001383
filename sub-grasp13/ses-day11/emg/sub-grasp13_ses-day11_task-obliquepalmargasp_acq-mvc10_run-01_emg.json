@@ -1,0 +1,29 @@
+{
+  "TaskName": "obliquepalmargasp",
+  "Manufacturer": "OT Bioelettronica",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 30.0293,
+  "RecordingType": "continuous",
+  "EMGReference": "monopolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Five 64-channel OT Bioelettronica HD-sEMG grids (320 channels total: three 8x8 GR10MM0808 10 mm IED grids around proximal right forearm + two 5x13 GR08MM1305 8 mm IED grids around distal right forearm; Yang et al., 2025, Fig. 1b-d).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 320,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Isometric ramp-and-hold oblique palmar grasp (Obl) on G200 handgrip dynamometer at 10% MVC target trapezoidal profile (5 s rest, 5 s ramp-up, 10 s hold, 5 s ramp-down, 5 s rest).",
+  "ManufacturersModelName": "Quattrocento (gain 150, 16-bit ADC)",
+  "InstitutionName": "Shanghai Jiao Tong University",
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 10.0,
+      "HighCutoffHz": 4400.0,
+      "FilterOrder": 1
+    }
+  }
+}

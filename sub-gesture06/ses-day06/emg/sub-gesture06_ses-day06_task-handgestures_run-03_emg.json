@@ -1,0 +1,29 @@
+{
+  "TaskName": "handgestures",
+  "Manufacturer": "OT Bioelettronica",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 180.1758,
+  "RecordingType": "continuous",
+  "EMGReference": "monopolar",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Five 64-channel OT Bioelettronica HD-sEMG grids (320 channels total: three 8x8 GR10MM0808 10 mm IED grids around proximal right forearm + two 5x13 GR08MM1305 8 mm IED grids around distal right forearm; Yang et al., 2025, Fig. 1b-d).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 320,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "180 s sequence of 11 right-hand and wrist gestures (10 s hold + 5 s inter-gesture rest, with 5 s initial and 20 s final rest) across 11 consecutive days.",
+  "ManufacturersModelName": "Quattrocento (gain 150, 16-bit ADC)",
+  "InstitutionName": "Shanghai Jiao Tong University",
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 10.0,
+      "HighCutoffHz": 4400.0,
+      "FilterOrder": 1
+    }
+  }
+}

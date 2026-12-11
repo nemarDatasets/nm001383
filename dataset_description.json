@@ -1,0 +1,27 @@
+{
+  "Name": "Dataset: CEMHSEY (ConsecutivE Multi-day High-density Surface ElectromyographY), Part II",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Shutian Yang",
+    "DongXuan Li",
+    "Chen Chen",
+    "Xiangyang Zhu"
+  ],
+  "EthicsApprovals": [
+    "All participants had signed the informed consents before the experiment. The experiment conforms to the Declaration of Helsinki and was approved by the academic ethics committee of Shanghai Jiao Tong University (approval number: E20240248I)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-05733-y"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/15070187",
+      "DOI": "10.5281/zenodo.15070187",
+      "Version": "2"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
