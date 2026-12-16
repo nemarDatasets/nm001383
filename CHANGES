@@ -1,2 +1,5 @@
+1.0.1 2026-12-16
+  - Added verbatim LICENSE file matching dataset_description.json (CC-BY-4.0).
+
 1.0.0 2026-12-11
   - Initial BIDS-EMG BDF conversion of all valid raw 2048 Hz 320-channel forearm HD-sEMG recordings across 11 consecutive days (GESTURE S1-S6 + GRASP S11-S13) from Zenodo record 15070187.
