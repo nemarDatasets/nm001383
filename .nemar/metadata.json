@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset: CEMHSEY (ConsecutivE Multi-day High-density Surface ElectromyographY), Part II",
-  "description": "CEMHSEY Part II is a consecutive multi-day high-density surface electromyography (HD-sEMG) dataset recorded from the right forearm of healthy volunteers over 11 consecutive days. It contains 320-channel monopolar recordings at 2048 Hz from five electrode grids. The release includes six GESTURE subjects and three GRASP subjects (S11-S13), converted to BIDS-EMG format. The dataset supports research on gesture and grasp recognition and on the stability of myoelectric patterns across days.",
-  "methods_description": "Recordings used an OT Bioelettronica Quattrocento amplifier (gain 150, 10-4400 Hz hardware bandpass, 2048 Hz sampling). Three 8x8 grids with 10 mm spacing covered the proximal forearm, and two 5x13 grids with 8 mm spacing covered the distal forearm. Each participant was recorded on 11 consecutive days. GESTURE trials lasted 180 s and GRASP trials lasted 30 s. No software filtering was applied, and the data were converted to 24-bit BDF.",
+  "description": "CEMHSEY Part II contains raw 320-channel high-density surface electromyography (HD-sEMG) recorded from the right forearm at 2048 Hz across 11 consecutive days. It includes six GESTURE participants and three GRASP participants (S11-S13), converted to BIDS-EMG format from the Zenodo release. The dataset supports research on the day-to-day stability of myoelectric signals and on gesture and grasp recognition.",
+  "methods_description": "Monopolar HD-sEMG was recorded with an OT Bioelettronica Quattrocento amplifier (gain 150, 10-4400 Hz hardware bandpass, no software filtering). Three 8x8 grids with 10 mm spacing covered the proximal forearm, and two 5x13 grids with 8 mm spacing covered the distal forearm. Sessions were run on 11 consecutive days, with 180-second GESTURE trials and 30-second GRASP trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3ffb5386f43f2c4a04da9e4d2f4722710ff6f3480ffe56d2f4e03db76eed33d8"
+  "source_hash": "aab4f302f6c857a2a24fe0b5e0e5893bbf27a2fd1842cb67fb4e23da7b8df09c"
 }
