@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001383-blue)](https://doi.org/10.82901/nemar.nm001383)
+
 # Dataset: CEMHSEY (ConsecutivE Multi-day High-density Surface ElectromyographY), Part II
 
 ## Overview
