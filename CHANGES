@@ -1,3 +1,5 @@
+1.0.3	2026-12-26
+	- Added a Source section to README.md and described the participant_id column in participants.json.
 1.0.2	2026-12-20
 	- Replaced abridged LICENSE with official CC-BY-4.0 legal code and added Directory Layout section to README.md.
 1.0.1	2026-12-16

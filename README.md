@@ -10,9 +10,12 @@ Raw continuous 2048 Hz 320-channel monopolar right-forearm high-density surface 
 - **Failed Trials Excluded Upstream (Table 2)**: Per Table 2 of Yang et al. (2025), the 3 corrupted/malfunctioning `GESTURE` files (`S2_Day3_Trial3.mat`, `S3_Day6_Trial2.mat`, `S3_Day10_Trial5.mat`) are excluded (`327` of `330` 180-second `GESTURE` trials + `1,386` of `1,386` 30-second `GRASP S11–S13` trials converted). Note per Usage Notes that `sub-gesture06` missed Day 7 and completed a makeup session on Day 12 labeled `D7`–`D11` (`ses-day07`–`ses-day11`) upstream.
 - **Unpublished Cross-Subdataset Participant Key**: Across the entire CEMHSEY study (`14` unique volunteers: 13 male, 1 female), 13 participated in `GRASP` (`S1`–`S13`) and 6 participated in `GESTURE` (`S1`–`S6`), with 5 volunteers participating in both sub-datasets; because no official cross-subdataset participant mapping key is published upstream, `sub-gesture01`–`sub-gesture06` and `sub-grasp11`–`sub-grasp13` are preserved as distinct sub-dataset participant directories (`subdataset` column in `participants.tsv`).
 
-## Ethics and Source Links
+## Ethics
 
 - **Ethics**: "All participants had signed the informed consents before the experiment. The experiment conforms to the Declaration of Helsinki and was approved by the academic ethics committee of Shanghai Jiao Tong University (approval number: E20240248I)." (`10.1038/s41597-025-05733-y`, `PMC12354741`)
+
+## Source
+
 - **Upstream Dataset (Part II)**: https://zenodo.org/records/15070187 (`doi:10.5281/zenodo.15070187`, `CC-BY-4.0`)
 - **Companion Data Descriptor**: https://doi.org/10.1038/s41597-025-05733-y (`PMC12354741`)
 
